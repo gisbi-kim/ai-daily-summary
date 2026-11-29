@@ -2519,6 +2519,13 @@
       "slack_ts": "1795946276.630339",
       "channel_id": "C0B07C6NQHL",
       "raw_text": "**AI News Brief — 2026-11-29 19:00 KST**\n\n1. **Hugging Face에서 악성 GGUF 5개·2,428회 다운로드 포착** — Malspark\nMalspark가 공개 모델 저장소 약 327만 개를 정적 스캔해 11월 27일 기준 악성 GGUF 저장소 5개를 보고했고, 합계 2,428회 다운로드됐어(다운로드 수는 피해자 수가 아님). 이 가운데 두 모델은 마지막 tensor 뒤에 Windows 실행 파일을 숨긴 뒤 chat template을 나중에 바꿔 PowerShell 실행을 유도했고, 나머지는 tool-hijacking template을 썼다고 분석했어.\n왜 중요: APRL 관점에서는 모델 weight도 단순 데이터가 아니라 실행 가능한 공급망 공격면으로 취급해야 하며, 해시 고정·template 변경 감시·격리 실행·최소 권한이 로컬 LLM과 agent 배포의 기본 통제가 돼야 해.\nhttps://malspark.com/blog/malicious-gguf-models-hugging-face/\n\n**한 줄 결론:** 이번 회차의 핵심 신호는 모델 파일과 chat template 자체가 악성 코드 전달·실행 유도의 매개가 될 수 있다는 점이야."
+    },
+    {
+      "id": "2026-11-30-0800",
+      "published_at": "2026-11-30T08:06:32.873+09:00",
+      "slack_ts": "1795993592.873239",
+      "channel_id": "C0B07C6NQHL",
+      "raw_text": "**AI News Brief — 2026-11-30 08:00 KST**\n\n이번 회차 주요 신규 업데이트 없음"
     }
   ],
   "schema_version": 1,
@@ -2526,5 +2533,5 @@
     "channel_id": "C0B07C6NQHL",
     "slack_channel": "#aprl-chat-ai-tips"
   },
-  "updated_at": "2026-11-29T18:57:56.630+09:00"
+  "updated_at": "2026-11-30T08:06:32.873+09:00"
 }
