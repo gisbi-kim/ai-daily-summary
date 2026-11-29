@@ -2512,6 +2512,13 @@
       "slack_ts": "1795921106.193749",
       "channel_id": "C0B07C6NQHL",
       "raw_text": "**AI News Brief — 2026-11-29 12:00 KST**\n\n1. **[업데이트] Gemini 4 Neon, OpenRouter 비공개 모델 일간 사용량 6위·전일 대비 561% 증가** — OpenRouter Rankings\n11월 19일 브리핑에서는 Neon의 출시와 benchmark 성능을 전했는데, 이번에 새로 확인된 변화는 실제 API 사용량이야. 11월 28일 완료 집계에서 Neon은 2.59T token으로 비공개 모델 6위에 올랐고 전일 대비 561% 늘었어.\n왜 중요: 연구팀 입장에서는 benchmark·가격상의 매력이 실제 workload 채택으로 이어지는 속도를 보여주는 신호라, agent·inference용 모델 라우팅 후보를 재평가할 근거가 돼.\nhttps://openrouter.ai/rankings?models=closed\n\n**한 줄 결론:** 오전 이후의 유일한 뚜렷한 신규 신호는 Gemini 4 Neon의 실사용 급증이고, 로보틱스·논문·인프라 피드에서는 중복을 제외하면 추가로 보낼 만한 새 발표가 없었어."
+    },
+    {
+      "id": "2026-11-29-1900",
+      "published_at": "2026-11-29T18:57:56.630+09:00",
+      "slack_ts": "1795946276.630339",
+      "channel_id": "C0B07C6NQHL",
+      "raw_text": "**AI News Brief — 2026-11-29 19:00 KST**\n\n1. **Hugging Face에서 악성 GGUF 5개·2,428회 다운로드 포착** — Malspark\nMalspark가 공개 모델 저장소 약 327만 개를 정적 스캔해 11월 27일 기준 악성 GGUF 저장소 5개를 보고했고, 합계 2,428회 다운로드됐어(다운로드 수는 피해자 수가 아님). 이 가운데 두 모델은 마지막 tensor 뒤에 Windows 실행 파일을 숨긴 뒤 chat template을 나중에 바꿔 PowerShell 실행을 유도했고, 나머지는 tool-hijacking template을 썼다고 분석했어.\n왜 중요: APRL 관점에서는 모델 weight도 단순 데이터가 아니라 실행 가능한 공급망 공격면으로 취급해야 하며, 해시 고정·template 변경 감시·격리 실행·최소 권한이 로컬 LLM과 agent 배포의 기본 통제가 돼야 해.\nhttps://malspark.com/blog/malicious-gguf-models-hugging-face/\n\n**한 줄 결론:** 이번 회차의 핵심 신호는 모델 파일과 chat template 자체가 악성 코드 전달·실행 유도의 매개가 될 수 있다는 점이야."
     }
   ],
   "schema_version": 1,
@@ -2519,5 +2526,5 @@
     "channel_id": "C0B07C6NQHL",
     "slack_channel": "#aprl-chat-ai-tips"
   },
-  "updated_at": "2026-11-29T11:58:26.193+09:00"
+  "updated_at": "2026-11-29T18:57:56.630+09:00"
 }
