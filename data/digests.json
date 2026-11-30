@@ -2526,6 +2526,13 @@
       "slack_ts": "1795993592.873239",
       "channel_id": "C0B07C6NQHL",
       "raw_text": "**AI News Brief — 2026-11-30 08:00 KST**\n\n이번 회차 주요 신규 업데이트 없음"
+    },
+    {
+      "id": "2026-11-30-1200",
+      "published_at": "2026-11-30T12:07:26.766+09:00",
+      "slack_ts": "1796008046.765679",
+      "channel_id": "C0B07C6NQHL",
+      "raw_text": "**AI News Brief — 2026-11-30 12:00 KST**\n\n1. **EM-WAM: 목표 기억과 돌발 이벤트 기억을 분리한 장기 dual-arm WAM** — Hugging Face Papers / arXiv\nEM-WAM은 video expert의 내부 신호만으로, 과제 진행을 담는 endogenous memory가 중요한 전체 frame을 남기고 나머지는 summary token으로 압축하며, exogenous memory는 잠깐 보인 예기치 않은 사건을 저장해 장면에서 사라진 뒤에도 action expert를 조정해. 새 RMBench-Dynamic의 8개 dual-arm task에서 58.8%, 기존 RMBench에서 81.7%, 실로봇에서 57/60 성공을 보고했어.\n왜 중요: APRL 관점에서는 long-horizon manipulation memory를 단순한 긴 history가 아니라 목표 관련 변화와 예측 불가능한 변화의 두 경로로 나눠, 가려진 과거와 돌발 상황을 동시에 행동에 반영하는 구체적 설계야.\nhttps://arxiv.org/abs/2611.35690\nhttps://huggingface.co/papers/2611.35690\n\n**한 줄 결론:** 장기 로봇 조작의 핵심이 과거를 모두 쌓는 데서 벗어나, 목표 진행과 돌발 변화를 서로 다른 기억 경로로 선별·유지하는 방향으로 구체화되고 있어."
     }
   ],
   "schema_version": 1,
@@ -2533,5 +2540,5 @@
     "channel_id": "C0B07C6NQHL",
     "slack_channel": "#aprl-chat-ai-tips"
   },
-  "updated_at": "2026-11-30T08:06:32.873+09:00"
+  "updated_at": "2026-11-30T12:07:26.766+09:00"
 }
